@@ -15,3 +15,9 @@ The fix was verified by rendering the selected README in the review browser and 
 Option A references `assets/profile-hero.svg` and `assets/profile-stack.svg`.
 Both assets must exist on the profile repository's default branch for GitHub to render them.
 The assets were committed alongside the README and validated as well-formed SVG files.
+
+## Profile animations should demonstrate owned work
+
+The profile previously used a generic third-party coding GIF beside the About section.
+That animation did not show Luke's projects and added another external media dependency.
+The verified fix replaces it with repository-owned grocery and finance evaluation GIFs whose displayed metrics come from committed fictional fixtures and regression-tested evaluators.

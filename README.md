@@ -35,13 +35,28 @@
   </tr>
 </table>
 
+## Real projects, measured results
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lukegeel101/grocery-shopping-agent-skill"><img src="https://raw.githubusercontent.com/lukegeel101/grocery-shopping-agent-skill/main/assets/demo.gif" alt="Grocery Shopping Agent evaluating three fictional delivery services" width="100%"></a>
+      <p><strong>Grocery evaluation:</strong> three fictional services, four required items, $7.25 estimated savings, two proposed substitutions, and zero orders placed.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lukegeel101/personal-finance-agent-skill"><img src="https://raw.githubusercontent.com/lukegeel101/personal-finance-agent-skill/main/assets/demo.gif" alt="Personal Finance Control Center evaluating fictional transactions" width="100%"></a>
+      <p><strong>Finance evaluation:</strong> sixteen fictional transactions, nine clean purchase records, three recurring candidates, and zero external actions.</p>
+    </td>
+  </tr>
+</table>
+
+Both demonstrations are generated from committed fictional fixtures and checked in CI.
+
 ## Selected experiments
 
 - [Blackjack Q-Learning RL](https://github.com/lukegeel101/BlackJack-Q-Learning-RL) - A measurement-first deep-RL lab with exact solvers and 2.4 million-hand evaluation.
-- [Index Rebalancing](https://github.com/lukegeel101/Index-Rebalancing) - Machine-learning research into how index changes affect stock prices.
+- [Index Rebalancing](https://github.com/lukegeel101/Index-Rebalancing) - Reproducible machine-learning research into the 24-hour price effect around S&P index changes.
 - [Spotify AI Agent](https://github.com/lukegeel101/Spotify-AI-Agent) - A voice-enabled conversational agent for Spotify playback and playlists.
-
-<img align="right" alt="Animated coding illustration" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 ## About me
 
