@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Luke Geel - Agentic AI Builder</title>
+  <desc id="desc">A dark blue profile banner connecting agentic systems, applied AI, augmented reality, and the Boston startup ecosystem.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07142b"/>
+      <stop offset="0.46" stop-color="#123a5a"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#84cc16"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#020617" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="26" fill="url(#bg)"/>
+  <circle cx="1110" cy="40" r="170" fill="#ffffff" opacity="0.05"/>
+  <circle cx="1060" cy="300" r="210" fill="#22d3ee" opacity="0.05"/>
+  <path d="M720 64C825 64 850 150 944 150S1068 96 1160 96" fill="none" stroke="url(#line)" stroke-width="3" opacity="0.75"/>
+  <path d="M720 214C808 214 850 150 944 150S1080 214 1160 214" fill="none" stroke="url(#line)" stroke-width="3" opacity="0.45"/>
+  <g fill="#fff" filter="url(#shadow)">
+    <circle cx="720" cy="64" r="12"/>
+    <circle cx="720" cy="214" r="12"/>
+    <circle cx="944" cy="150" r="17"/>
+    <circle cx="1160" cy="96" r="12"/>
+    <circle cx="1160" cy="214" r="12"/>
+  </g>
+  <g transform="translate(68 64)" font-family="Arial, Helvetica, sans-serif">
+    <text x="0" y="28" fill="#a5f3fc" font-size="17" font-weight="700" letter-spacing="2.5">AGENTIC SYSTEMS · APPLIED AI · AR</text>
+    <text x="0" y="96" fill="#ffffff" font-size="58" font-weight="800">Luke Geel</text>
+    <text x="0" y="138" fill="#dbeafe" font-size="23">Founding AI engineer building useful agents and ambitious experiments.</text>
+    <g transform="translate(0 170)" font-size="15" font-weight="700">
+      <rect width="172" height="40" rx="20" fill="#ffffff" opacity="0.13"/>
+      <text x="21" y="26" fill="#ffffff">Agentic Skills</text>
+      <g transform="translate(186 0)">
+        <rect width="162" height="40" rx="20" fill="#ffffff" opacity="0.13"/>
+        <text x="21" y="26" fill="#ffffff">AI Research</text>
+      </g>
+      <g transform="translate(362 0)">
+        <rect width="186" height="40" rx="20" fill="#ffffff" opacity="0.13"/>
+        <text x="21" y="26" fill="#ffffff">Boston Ecosystem</text>
+      </g>
+    </g>
+  </g>
+</svg>
