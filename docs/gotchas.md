@@ -27,8 +27,3 @@ The verified fix replaces it with repository-owned grocery and finance evaluatio
 The profile README described demos with implementation-facing phrases such as "committed fictional fixtures," "checked in CI," "zero external actions," and "recurring candidates."
 Those details are useful in technical documentation, but they read like internal evaluation output in a public portfolio.
 The verified fix keeps the supported results while rewriting the profile around what each project does and moving fixture, CI, and safety-control details out of the public-facing copy.
-
-## BrowserAct may be blocked by quarantined native extensions on macOS
-
-BrowserAct 1.4.2 installed successfully through `uv`, but macOS refused to load Pillow's `_imaging` extension because the downloaded binary carried a quarantine attribute and its signature was not accepted by system policy.
-The verified workaround for this profile-only check is to use Codex's built-in isolated browser instead of clearing quarantine metadata or weakening macOS security controls.
