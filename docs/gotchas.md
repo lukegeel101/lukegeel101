@@ -21,3 +21,14 @@ The assets were committed alongside the README and validated as well-formed SVG 
 The profile previously used a generic third-party coding GIF beside the About section.
 That animation did not show Luke's projects and added another external media dependency.
 The verified fix replaces it with repository-owned grocery and finance evaluation GIFs whose displayed metrics come from committed fictional fixtures and regression-tested evaluators.
+
+## Keep internal evaluation language out of portfolio copy
+
+The profile README described demos with implementation-facing phrases such as "committed fictional fixtures," "checked in CI," "zero external actions," and "recurring candidates."
+Those details are useful in technical documentation, but they read like internal evaluation output in a public portfolio.
+The verified fix keeps the supported results while rewriting the profile around what each project does and moving fixture, CI, and safety-control details out of the public-facing copy.
+
+## BrowserAct may be blocked by quarantined native extensions on macOS
+
+BrowserAct 1.4.2 installed successfully through `uv`, but macOS refused to load Pillow's `_imaging` extension because the downloaded binary carried a quarantine attribute and its signature was not accepted by system policy.
+The verified workaround for this profile-only check is to use Codex's built-in isolated browser instead of clearing quarantine metadata or weakening macOS security controls.
