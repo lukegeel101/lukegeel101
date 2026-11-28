@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+  <title id="title">Blackjack Intelligence Lab - player edge by agent</title>
+  <desc id="desc">Player edge over 7.2 million hands per agent: Flat-bet Basic -0.642 percent, Hi-Lo Counter +1.201 percent, RL DQN +0.808 percent, Integrated solver agent +1.335 percent.</desc>
+  <rect width="900" height="330" rx="22" fill="#0b2e1f"/>
+  <rect x="1" y="1" width="898" height="328" rx="21" fill="none" stroke="#14532d" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="40" y="50" fill="#f0fdf4" font-size="24" font-weight="700">Player edge by agent</text>
+    <text x="40" y="76" fill="#86efac" font-size="14">7.2M hands per agent · identical shoes · 8 decks · H17 · 1-50 bet spread</text>
+    <!-- zero line at x=300; scale 300px per 1.5% => 200px per 1% -->
+    <line x1="300" y1="100" x2="300" y2="290" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="300" y="310" fill="#86efac" font-size="12" text-anchor="middle">0%</text>
+    <text x="500" y="310" fill="#86efac" font-size="12" text-anchor="middle">+1%</text>
+    <line x1="500" y1="100" x2="500" y2="290" stroke="#4ade80" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="200" y="310" fill="#86efac" font-size="12" text-anchor="middle">-0.5%</text>
+    <line x1="200" y1="100" x2="200" y2="290" stroke="#4ade80" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <g font-size="15" font-weight="600">
+      <text x="40" y="131" fill="#dcfce7">Flat-bet Basic</text>
+      <rect x="171.6" y="112" width="128.4" height="28" rx="6" fill="#f87171"/>
+      <text x="235.8" y="131" fill="#450a0a" text-anchor="middle" font-size="14" font-weight="800">-0.642%</text>
+
+      <text x="40" y="177" fill="#dcfce7">Hi-Lo Counter</text>
+      <rect x="300" y="158" width="240.2" height="28" rx="6" fill="#facc15"/>
+      <text x="552" y="177" fill="#fef9c3" font-size="14">+1.201%</text>
+
+      <text x="40" y="223" fill="#dcfce7">RL DQN</text>
+      <rect x="300" y="204" width="161.6" height="28" rx="6" fill="#60a5fa"/>
+      <text x="474" y="223" fill="#dbeafe" font-size="14">+0.808%</text>
+
+      <text x="40" y="269" fill="#ffffff" font-weight="800">Integrated ♠</text>
+      <rect x="300" y="250" width="267" height="28" rx="6" fill="#4ade80"/>
+      <text x="580" y="269" fill="#bbf7d0" font-size="14" font-weight="800">+1.335%</text>
+    </g>
+
+    <g transform="translate(660 120)">
+      <rect width="210" height="150" rx="14" fill="#052e16" stroke="#166534"/>
+      <text x="18" y="32" fill="#86efac" font-size="12" font-weight="700" letter-spacing="1.5">VS HI-LO COUNTER</text>
+      <text x="18" y="72" fill="#4ade80" font-size="30" font-weight="800">+0.134%</text>
+      <text x="18" y="96" fill="#dcfce7" font-size="13">95% CI +0.021 to +0.247</text>
+      <text x="18" y="124" fill="#86efac" font-size="12">Same bets, better allocation</text>
+      <text x="18" y="140" fill="#86efac" font-size="12">and solver-distilled play</text>
+    </g>
+  </g>
+</svg>
