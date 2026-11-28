@@ -17,7 +17,7 @@
     <g font-size="15" font-weight="600">
       <text x="40" y="131" fill="#dcfce7">Flat-bet Basic</text>
       <rect x="171.6" y="112" width="128.4" height="28" rx="6" fill="#f87171"/>
-      <text x="160" y="131" fill="#fecaca" text-anchor="end" font-size="14">-0.642%</text>
+      <text x="235.8" y="131" fill="#450a0a" text-anchor="middle" font-size="14" font-weight="800">-0.642%</text>
 
       <text x="40" y="177" fill="#dcfce7">Hi-Lo Counter</text>
       <rect x="300" y="158" width="240.2" height="28" rx="6" fill="#facc15"/>
